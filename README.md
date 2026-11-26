@@ -1,3 +1,4 @@
+<img width="1904" height="841" alt="Screenshot 2026-06-13 114204" src="https://github.com/user-attachments/assets/42941855-a828-4530-85f0-38c8e3b70ab9" />
 **Full-Stack Resource Management Solution with integrated QA Incident Tracking.**
 
 ---
